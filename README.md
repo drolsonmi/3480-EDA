@@ -1,1 +1,3 @@
-# 3480-EDA
+# Exploratory Data Analysis (EDA) Homework Assignment
+MATH 3480
+
